@@ -1,4 +1,4 @@
-- [Home](Home.md)
-- [Consumo de LLMs usando Ollama API](tutorial_ollama_api)
-- [Creación de Modelfiles y Modelos Personalizados con Ollama](tutorial_modelfile_ollama)
-- [Consumo de LLMs con Ollama usando el SDK de Python](tutorial_ollama_sdk_python)
+- [Home](Home)
+- [Guía de la API de Ollama](ollama_api)
+- [Creación de Modelfiles y Modelos Personalizados con Ollama](ollama_modelfile)
+- [SDK de Python para Ollama](ollama_python_sdk)
